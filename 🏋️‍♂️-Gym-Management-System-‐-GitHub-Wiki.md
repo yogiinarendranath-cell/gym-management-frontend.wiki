@@ -1,5 +1,5 @@
-🏋️‍♂️ Gym Management System - GitHub Wiki
 Welcome to the Gym Management System Wiki!
+
 This comprehensive documentation will help you understand, set up, and deploy the Gym Management System - a full-stack application for managing gym operations including members, trainers, classes, and payments.
 
 📚 Table of Contents
@@ -432,7 +432,7 @@ in the Software without restriction...
 Support
 For questions, issues, or feature requests:
 
-📧 Email: narendra.nath@example.com
+📧 Email: yogiinarendranath@gmail.com
 
 🐙 GitHub Issues: Create Issue
 
